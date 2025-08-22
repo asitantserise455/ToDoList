@@ -1,0 +1,170 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(226, 242, 242);
+    font-family: Arial, sans-serif;
+}
+
+.container::-webkit-scrollbar {
+    width: 10px;
+}
+
+.container::-webkit-scrollbar-track {
+    background: rgb(20, 60, 80);
+    border-radius: 10px;
+}
+
+.container::-webkit-scrollbar-thumb {
+    background: crimson;
+    border-radius: 10px;
+    border: 2px solid rgb(20, 60, 80);
+}
+
+.container::-webkit-scrollbar-thumb:hover {
+    background: darkred;
+}
+
+.container {
+    scrollbar-width: thin;
+    scrollbar-color: crimson rgb(20, 60, 80);
+}
+
+.container {
+    border: none;
+    border-radius: 15px;
+    background-color: rgb(6, 52, 75);
+    width: 90%;
+     overflow-y: scroll !important;
+     max-height: 500px !important;
+    max-width: 500px;
+    min-height: 50vh;
+    box-shadow: 4px 5px 6px rgba(0,0,0,0.3);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 1rem;
+   
+}
+
+.header {
+    text-align: center;
+    padding: 15px;
+    font-size: 1.7em;
+    font-weight: 900;
+    border-bottom: 0.5px solid white;
+    
+}
+
+.addtask {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 2rem;
+    
+}
+
+.input {
+   padding: 1rem;
+    border-radius: 5px;
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+
+}
+
+button {
+    background-color: rgb(214, 248, 169);
+    color: black;
+   padding: 1rem !important;
+    border-radius: 5px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    width: 100% !important;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+button:hover {
+    border: 1px solid black;
+    box-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+    color: white;
+    font-weight: 700;
+    background-color: brown;
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-grow: 1;
+    overflow-y: auto;
+    width: 100%;
+}
+.buttons {
+    background-color: rgb(214, 248, 169) !important;
+    color: rgb(177, 155, 155);
+    
+    padding: 1rem !important;
+    border-radius: 5px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    width: 100% !important;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    cursor: pointer !important;
+}
+
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+      cursor: pointer !important;
+    border: 1px solid white;
+    border-radius: 7px;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+/* Delete All button style */
+.buttondelete {
+    width: 100%;
+    max-width: 120px;
+    margin: 10px auto;
+    background-color: crimson;
+    color: white;
+    text-align: center;
+}
+
+.buttondelete:hover {
+    background-color: darkred;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .header {
+        font-size: 1.4em;
+    }
+
+    .input {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .addtask {
+        flex-direction: column;
+    }
+}
