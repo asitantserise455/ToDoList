@@ -110,8 +110,7 @@ button:hover {
 .buttons {
     background-color: rgb(214, 248, 169) !important;
     color: rgb(177, 155, 155);
-    
-    padding: 1rem !important;
+     padding: 1rem !important;
     border-radius: 5px;
     border: 1px solid transparent;
     cursor: pointer;
